@@ -1,0 +1,28 @@
+.support-page {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.support-form textarea {
+  width: 100%;
+  height: 140px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: none;
+}
+
+.support-form button {
+  margin-top: 12px;
+  padding: 10px 15px;
+  background: #0b63ff;
+  color: #fff;
+  border-radius: 8px;
+  border: none;
+}
+
+.success-msg {
+  color: green;
+  margin-top: 10px;
+}

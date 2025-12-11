@@ -1,0 +1,17 @@
+.messages-page {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.msg-card {
+  background: #eef3ff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.msg-card span {
+  font-size: 0.8rem;
+  color: #777;
+}

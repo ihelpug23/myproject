@@ -1,0 +1,83 @@
+/* PAGE WRAPPER */
+.users-page {
+  padding: 30px;
+}
+
+/* HEADER */
+.users-page h1 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* FILTER BAR */
+.filters-bar {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filters-bar input,
+.filters-bar select {
+  padding: 10px 14px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+/* ROLE BADGES */
+.role-badge {
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: white;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+/* Colors for each role */
+.role-badge.admin {
+  background: #007bff;
+}
+
+.role-badge.family {
+  background: #28a745;
+}
+
+.role-badge.caregiver {
+  background: #ff9800;
+}
+
+/* TABLE STYLING (FROM ADMIN SYSTEM) */
+.users-table th,
+.users-table td {
+  padding: 14px 18px;
+  font-size: 15px;
+}
+
+/* PAGINATION */
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.pagination button {
+  padding: 8px 16px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.pagination button:disabled {
+  background: #99c2ff;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-weight: 600;
+}

@@ -1,0 +1,184 @@
+/* ==========================================================
+   BACKGROUND WRAPPER
+========================================================== */
+.auth-background {
+  height: 100vh;
+  width: 100%;
+
+  /* Load background image from public/assets/bg.jpg */
+  background-image: url("/assets/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: "Poppins", sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+/* LIGHT OVERLAY (Background remains visible!) */
+.auth-background::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.20); /* light overlay */
+  backdrop-filter: blur(2px);
+  z-index: 1;
+}
+
+/* ==========================================================
+   FLOATING GLOW EFFECT
+========================================================== */
+.auth-background::after {
+  content: "";
+  position: absolute;
+  top: -150px;
+  right: -150px;
+  width: 450px;
+  height: 450px;
+
+  background: radial-gradient(circle, rgba(255,255,255,0.22), transparent 70%);
+  filter: blur(60px);
+
+  z-index: 1;
+  animation: floatGlow 8s infinite alternate ease-in-out;
+}
+
+@keyframes floatGlow {
+  from { transform: translate(0,0); }
+  to { transform: translate(-40px, 40px); }
+}
+
+/* ==========================================================
+   GLASS REGISTER CARD
+========================================================== */
+.auth-card {
+  position: relative;
+  width: 440px;
+  padding: 45px 40px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  box-shadow: 0 8px 40px rgba(0,0,0,0.35);
+
+  text-align: center;
+  color: white;
+  z-index: 2;
+
+  animation: fadeIn 1s ease forwards;
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.auth-card h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+
+/* ==========================================================
+   INPUTS & SELECT
+========================================================== */
+.auth-card input,
+.auth-card select {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 16px;
+
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.35);
+
+  background: rgba(255,255,255,0.18);
+  color: white;
+
+  outline: none;
+  font-size: 15px;
+  transition: 0.25s;
+}
+
+.auth-card input::placeholder {
+  color: #e1e1e1;
+}
+
+.auth-card input:focus,
+.auth-card select:focus {
+  background: rgba(255,255,255,0.28);
+  border-color: rgba(255,255,255,0.6);
+  transform: translateY(-2px);
+}
+
+/* ==========================================================
+   REGISTER BUTTON
+========================================================== */
+.auth-card button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, #0058ff, #2fa8ff);
+  border: none;
+  color: white;
+
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.25s;
+  box-shadow: 0 6px 22px rgba(0, 120, 255, 0.35);
+}
+
+.auth-card button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 120, 255, 0.5);
+}
+
+/* ==========================================================
+   LOGIN REDIRECT LINK
+========================================================== */
+.login-redirect {
+  margin-top: 20px;
+  color: #e8e8e8;
+  font-size: 14px;
+}
+
+.login-redirect a {
+  color: #d6e4ff;
+  text-decoration: underline;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.login-redirect a:hover {
+  color: white;
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+@media (max-width: 480px) {
+  .auth-card {
+    width: 90%;
+    padding: 35px 25px;
+  }
+
+  .auth-card h2 {
+    font-size: 26px;
+  }
+}

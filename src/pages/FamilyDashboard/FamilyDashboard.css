@@ -1,0 +1,347 @@
+/* ------------------------------
+   MAIN LAYOUT
+--------------------------------*/
+.dashboard-layout {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background: #f5f7fa;
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+/* ------------------------------
+   HEADER
+--------------------------------*/
+.header h2 {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.header p {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.choose-plan-btn {
+  background: #6c63ff;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+.choose-plan-btn:hover {
+  background: #584bf0;
+}
+
+/* ------------------------------
+   PLAN MODAL (Your Design)
+--------------------------------*/
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.45);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 200;
+}
+
+.plan-modal {
+  width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+.plan-modal h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* 🔥 Your plan option design (copied exactly but improved) */
+.plan-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px;
+  border: 1px solid #ddd;
+  border-radius: 14px;
+  margin-bottom: 14px;
+  background: #fdfdfd;
+  transition: 0.25s;
+}
+
+.plan-option:hover {
+  border-color: #6c63ff;
+  background: #f6f4ff;
+  transform: translateY(-2px);
+}
+
+.plan-option h4 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.plan-option p {
+  font-size: 15px;
+  color: #333;
+}
+
+.plan-option button {
+  background: #6c63ff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.plan-option button:hover {
+  background: #584bf0;
+}
+
+/* Close button */
+.close-modal {
+  width: 100%;
+  background: #ccc;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.close-modal:hover {
+  background: #b5b5b5;
+}
+
+/* ------------------------------
+   STATS CARDS
+--------------------------------*/
+.stats-cards {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.stats-cards .card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.stats-cards .card h3 {
+  font-size: 16px;
+  color: #444;
+}
+
+.stats-cards .card p {
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 5px;
+}
+
+/* Colors */
+.pending { border-left: 4px solid #ffb020; }
+.accepted { border-left: 4px solid #28c76f; }
+.completed { border-left: 4px solid #0096ff; }
+.rejected { border-left: 4px solid #e63946; }
+.total { border-left: 4px solid #6c63ff; }
+
+/* ------------------------------
+   NOTIFICATIONS
+--------------------------------*/
+.section-title {
+  margin-top: 40px;
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.notifications {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.notification-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+}
+
+.notification-card span {
+  font-size: 12px;
+  color: #777;
+}
+
+/* ------------------------------
+   BOOKINGS TABLE
+--------------------------------*/
+.dashboard-table {
+  width: 100%;
+  margin-top: 10px;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.dashboard-table th,
+.dashboard-table td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+}
+
+.dashboard-table th {
+  background: #fafafa;
+  text-align: left;
+  font-weight: 600;
+}
+
+.status {
+  text-transform: capitalize;
+  font-weight: 600;
+}
+
+.status.pending { color: #ffb020; }
+.status.accepted { color: #28c76f; }
+.status.completed { color: #0096ff; }
+.status.rejected { color: #e63946; }
+
+.pay-btn {
+  background: #6c63ff;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pay-btn:hover {
+  background: #584bf0;
+}
+
+/* Tags */
+.accepted-tag,
+.rejected-tag,
+.completed-tag {
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.accepted-tag { background: #e4fced; color: #2f9e62; }
+.rejected-tag { background: #ffe6e8; color: #d93545; }
+.completed-tag { background: #e5f2ff; color: #0067c5; }
+
+/* ------------------------------
+   CAREGIVER GRID
+--------------------------------*/
+.caregiver-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.caregiver-card {
+  background: white;
+  border-radius: 16px;
+  padding: 15px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+  transition: 0.25s;
+}
+
+.caregiver-card:hover {
+  transform: translateY(-3px);
+}
+
+.caregiver-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.cg-location {
+  color: #777;
+}
+
+.cg-meta {
+  color: #444;
+  margin-bottom: 12px;
+}
+
+.cg-buttons button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.cg-buttons button:first-child {
+  background: #6c63ff;
+  color: white;
+}
+
+.cg-buttons .outline {
+  background: white;
+  border: 1px solid #6c63ff;
+  color: #6c63ff;
+}
+
+.cg-buttons .outline:hover {
+  background: #f4f1ff;
+}
+
+/* ------------------------------
+   RESPONSIVE
+--------------------------------*/
+@media (max-width: 900px) {
+  .stats-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .plan-modal {
+    width: 90%;
+  }
+}
+
+@media (max-width: 600px) {
+  .stats-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .caregiver-grid {
+    grid-template-columns: 1fr;
+  }
+}

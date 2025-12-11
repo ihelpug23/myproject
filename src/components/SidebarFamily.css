@@ -1,0 +1,110 @@
+/* ----------------------------------
+   SIDEBAR LAYOUT
+-----------------------------------*/
+.family-sidebar {
+  width: 240px;
+  background: #ffffff;
+  padding: 25px 20px;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  border-right: 1px solid #e5e5e5;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+}
+
+/* ----------------------------------
+   TITLE
+-----------------------------------*/
+.side-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #6c63ff;
+  text-align: center;
+}
+
+/* ----------------------------------
+   MENU LIST
+-----------------------------------*/
+.family-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.family-sidebar li {
+  margin-bottom: 15px;
+}
+
+/* LINKS */
+.family-sidebar a {
+  text-decoration: none;
+  font-size: 16px;
+  color: #444;
+  padding: 12px 14px;
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+  transition: 0.25s;
+  font-weight: 500;
+}
+
+/* ----------------------------------
+   HOVER EFFECT
+-----------------------------------*/
+.family-sidebar a:hover {
+  background: #f4f1ff;
+  color: #6c63ff;
+  transform: translateX(4px);
+}
+
+/* ----------------------------------
+   ACTIVE PAGE
+-----------------------------------*/
+.family-sidebar .active a,
+.family-sidebar li.active a {
+  background: #6c63ff;
+  color: white !important;
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(108, 99, 255, 0.35);
+  transform: translateX(6px);
+}
+
+/* ----------------------------------
+   LOGOUT
+-----------------------------------*/
+.family-sidebar a[style] {
+  font-weight: 700;
+  color: red !important;
+}
+
+.family-sidebar a[style]:hover {
+  background: #ffe6e6;
+  transform: translateX(4px);
+}
+
+/* ----------------------------------
+   RESPONSIVE
+-----------------------------------*/
+@media (max-width: 850px) {
+  .family-sidebar {
+    width: 200px;
+    padding: 20px 15px;
+  }
+
+  .family-sidebar a {
+    font-size: 15px;
+  }
+
+  .side-title {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .family-sidebar {
+    display: none;  /* You can change to a collapsible menu later */
+  }
+}

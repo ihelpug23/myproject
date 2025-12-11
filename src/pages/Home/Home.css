@@ -1,0 +1,285 @@
+/* --------------------------------------------------
+   GLOBAL PREMIUM THEME
+-------------------------------------------------- */
+:root {
+  --primary: #0066ff;
+  --secondary: #4bb8ff;
+  --accent: #00c6ff;
+  --bg-light: #f5f7fd;
+  --text-dark: #1b1b1b;
+  --radius: 20px;
+  --shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+  --transition: all 0.3s ease;
+}
+
+.home-page {
+  font-family: "Inter", sans-serif;
+  background: white;
+  color: var(--text-dark);
+}
+
+/* --------------------------------------------------
+   HERO
+-------------------------------------------------- */
+.home-hero {
+  padding: 170px 20px;
+  background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+            url("/assets/bg1.jpeg") center/cover fixed no-repeat;
+  text-align: center;
+  color: white;
+  display: flex;
+  justify-content: center;
+}
+
+.home-inner {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.25);
+  padding: 45px 40px;
+  max-width: 820px;
+  border-radius: 25px;
+  animation: fadeUp 1.2s ease;
+  box-shadow: var(--shadow);
+}
+
+.home-inner h1 {
+  font-size: 48px;
+  font-weight: 800;
+}
+
+.home-inner .accent {
+  color: var(--accent);
+}
+
+.search-form {
+  margin-top: 30px;
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.input-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 13px 14px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  width: 260px;
+}
+
+.input-icon svg {
+  margin-right: 10px;
+  color: var(--primary);
+}
+
+.input-icon input {
+  border: none;
+  width: 100%;
+  font-size: 16px;
+}
+
+.search-form button {
+  padding: 15px 30px;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  font-size: 17px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: var(--transition);
+}
+
+.search-form button:hover {
+  transform: translateY(-3px);
+}
+
+/* --------------------------------------------------
+   HOW IT WORKS
+-------------------------------------------------- */
+.how-it-works {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.step {
+  background: white;
+  padding: 25px 28px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  min-width: 220px;
+  transition: var(--transition);
+  text-align: center;
+}
+
+.step svg {
+  margin-bottom: 10px;
+  color: var(--primary);
+}
+
+.step:hover {
+  transform: translateY(-8px);
+}
+
+/* --------------------------------------------------
+   SERVICE CATEGORIES
+-------------------------------------------------- */
+.categories {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 28px;
+}
+
+.category {
+  background: white;
+  padding: 30px 20px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  font-weight: 600;
+  text-align: center;
+  transition: var(--transition);
+}
+
+.category svg {
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.category:hover {
+  transform: translateY(-8px);
+}
+
+/* --------------------------------------------------
+   WHY SECTION
+-------------------------------------------------- */
+.why {
+  padding: 80px 20px;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+}
+
+.why-card {
+  background: white;
+  padding: 30px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+  transition: var(--transition);
+}
+
+.why-card svg {
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.why-card:hover {
+  transform: translateY(-8px);
+}
+
+/* --------------------------------------------------
+   TESTIMONIALS
+-------------------------------------------------- */
+.testimonials {
+  padding: 80px 20px;
+  background: var(--bg-light);
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.testimonial {
+  background: white;
+  padding: 25px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  font-style: italic;
+}
+
+.testimonial:hover {
+  transform: translateY(-8px);
+}
+
+/* --------------------------------------------------
+   CTA
+-------------------------------------------------- */
+.cta {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.cta button {
+  padding: 18px 45px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  font-size: 22px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: var(--transition);
+}
+
+.cta button:hover {
+  transform: translateY(-8px);
+}
+
+/* --------------------------------------------------
+   ANIMATION
+-------------------------------------------------- */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --------------------------------------------------
+   RESPONSIVE
+-------------------------------------------------- */
+@media (max-width: 768px) {
+  .home-inner h1 {
+    font-size: 32px;
+  }
+
+  .input-icon {
+    width: 100%;
+  }
+
+  .search-form button {
+    width: 100%;
+    justify-content: center;
+  }
+}

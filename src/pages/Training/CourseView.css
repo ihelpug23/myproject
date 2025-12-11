@@ -1,0 +1,26 @@
+.course-view-page {
+  padding: 25px;
+}
+
+.lesson-box {
+  margin-top: 20px;
+  background: #fff;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.07);
+}
+
+.btn-complete {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  background: #0066ff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.done-box {
+  margin-top: 25px;
+  text-align: center;
+}

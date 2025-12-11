@@ -1,0 +1,92 @@
+/* PAGE WRAPPER */
+.admin-page {
+  padding: 30px;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+/* HEADINGS */
+.admin-page h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* STATE TEXTS */
+.loading-text,
+.error-text,
+.empty-text {
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.error-text {
+  color: #ff6b6b;
+}
+
+.empty-text {
+  opacity: 0.8;
+}
+
+/* TABLE WRAPPER FOR RESPONSIVENESS */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  overflow: hidden;
+
+  /* GLASS EFFECT */
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 16px;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* TABLE HEAD */
+.admin-table thead {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.admin-table th {
+  padding: 14px;
+  font-weight: 600;
+  text-align: left;
+  color: #fff;
+  font-size: 15px;
+}
+
+/* TABLE BODY */
+.admin-table td {
+  padding: 12px 14px;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  color: #f1f1f1;
+}
+
+/* ROW HOVERS */
+.admin-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transition: 0.2s;
+}
+
+/* LAST ROW SHOULD HAVE NO BORDER */
+.admin-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* RESPONSIVE: SCROLL ON SMALL SCREENS */
+@media (max-width: 768px) {
+  .admin-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .admin-table th,
+  .admin-table td {
+    font-size: 13px;
+    padding: 10px;
+  }
+}

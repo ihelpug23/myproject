@@ -1,0 +1,96 @@
+/* PAGE WRAPPER */
+.bookings-page {
+  padding: 30px;
+}
+
+/* HEADER */
+.bookings-page h1 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+/* EMPTY + LOADING TEXT */
+.loading-text,
+.empty-text {
+  font-size: 16px;
+  color: #555;
+}
+
+/* TABLE STYLE (inherits from pending-table in AdminCaregivers) */
+.booking-table th,
+.booking-table td {
+  padding: 14px 20px;
+  font-size: 15px;
+}
+
+/* STATUS BADGES */
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: capitalize;
+  color: white;
+}
+
+/* Status styles */
+.status-badge.pending {
+  background: #ffc107;
+  color: #222;
+}
+
+.status-badge.approved {
+  background: #28a745;
+}
+
+.status-badge.completed {
+  background: #007bff;
+}
+
+.status-badge.cancelled {
+  background: #dc3545;
+}
+/* FILTERS BAR */
+.filters-bar {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filters-bar input,
+.filters-bar select {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+/* PAGINATION */
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pagination button {
+  padding: 8px 16px;
+  background: #007bff;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.pagination button:disabled {
+  background: #9bbcf3;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-size: 15px;
+  font-weight: 600;
+}

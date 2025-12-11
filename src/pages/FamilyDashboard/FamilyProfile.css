@@ -1,0 +1,30 @@
+.profile-page {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+}
+
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.profile-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+}
+
+.profile-form button {
+  padding: 12px;
+  background: #0b63ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+.success {
+  color: green;
+  margin-top: 10px;
+}

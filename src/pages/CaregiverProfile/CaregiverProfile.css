@@ -1,0 +1,185 @@
+/* Container */
+.cg-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Inter, sans-serif;
+}
+
+/* Header Card */
+.cg-header-card {
+  display: flex;
+  gap: 25px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  animation: fadeUp 0.5s ease;
+}
+
+.cg-photo {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.cg-info {
+  flex: 1;
+}
+
+.cg-name {
+  font-size: 30px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.cg-category {
+  font-size: 18px;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+.verified-badge, .unverified-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.verified-badge {
+  background: #e7f8ee;
+  color: #0a8f47;
+}
+
+.unverified-badge {
+  background: #fff2f2;
+  color: #d9534f;
+}
+
+/* Meta */
+.cg-meta {
+  display: flex;
+  gap: 16px;
+  margin: 12px 0;
+  flex-wrap: wrap;
+  font-size: 15px;
+  color: #444;
+}
+
+.cg-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Skills */
+.cg-skills {
+  margin-top: 10px;
+}
+
+.skill-tag {
+  background: #eef5ff;
+  padding: 6px 12px;
+  border-radius: 14px;
+  margin-right: 6px;
+  font-size: 13px;
+}
+
+/* Rating */
+.cg-rating {
+  margin-top: 14px;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.star {
+  color: #ffbb00;
+}
+
+/* Sections */
+.cg-section {
+  margin-top: 35px;
+}
+
+.cg-section h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.cg-section p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Book Now */
+.cg-book-section {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.book-btn {
+  background: linear-gradient(135deg, #0066ff, #4bb8ff);
+  color: white;
+  padding: 14px 35px;
+  border-radius: 14px;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0,102,255,0.3);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.book-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from { opacity:0; transform: translateY(20px); }
+  to { opacity:1; transform: translateY(0); }
+}
+.certified-badge {
+  background: #d9f7d9;
+  color: #0a8a0a;
+  padding: 6px 10px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.verified-badge {
+  background: #e6f1ff;
+  color: #0055ff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  display: inline-flex;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.unverified-badge {
+  background: #fff1f1;
+  color: #d40000;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cg-badges {
+  display: flex;
+  gap: 10px;
+  margin: 8px 0;
+}

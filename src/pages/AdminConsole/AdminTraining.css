@@ -1,0 +1,102 @@
+.admin-training-container {
+  padding: 25px;
+  background: #ffffff;
+}
+
+.admin-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.training-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.training-table th,
+.training-table td {
+  padding: 14px 18px;
+  border-bottom: 1px solid #eee;
+}
+
+.training-table th {
+  background: #f7f9ff;
+  font-weight: 700;
+  text-align: left;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status.approved {
+  background: #d4f8d4;
+  color: #0a8a0a;
+}
+
+.status.rejected {
+  background: #ffe0e0;
+  color: #c40000;
+}
+
+.status.completed {
+  background: #fff7d1;
+  color: #b38b00;
+}
+
+.btn-approve {
+  background: #0aa80a;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-reject {
+  background: #c40000;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  border: none;
+}
+
+.download-link {
+  color: #0066ff;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.muted {
+  color: #777;
+}
+
+.admin-load {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+.spin {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

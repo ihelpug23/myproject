@@ -1,0 +1,5 @@
+.earnings-page { padding: 28px; background:#f8fafc; min-height:70vh; }
+.earnings-header h2 { margin-bottom: 18px; }
+.earnings-cards { display:flex; gap:16px; margin-bottom:20px; }
+.earnings-cards .card { background:#fff;padding:16px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,0.06);flex:1;text-align:center;}
+.completed-list .completed-row { display:flex;justify-content:space-between;padding:12px;background:#fff;border-radius:8px;margin-bottom:8px; }

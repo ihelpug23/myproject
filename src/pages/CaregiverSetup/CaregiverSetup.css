@@ -1,0 +1,118 @@
+/* ============================================
+   GLOBAL WRAPPER
+============================================ */
+.setup-container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ============================================
+   PAGE TITLE
+============================================ */
+.setup-container h2 {
+  font-size: 30px;
+  font-weight: 600;
+  color: #1e1e1e;
+  margin-bottom: 30px;
+  letter-spacing: -0.5px;
+}
+
+/* ============================================
+   FORM CARD
+============================================ */
+.setup-form {
+  width: 100%;
+  max-width: 550px;
+  background: #ffffff;
+  padding: 35px 30px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  box-shadow:
+    0px 2px 6px rgba(0, 0, 0, 0.05),
+    0px 12px 40px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  row-gap: 22px;
+}
+
+/* ============================================
+   LABELS
+============================================ */
+.setup-form label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+/* ============================================
+   INPUTS & TEXTAREA
+============================================ */
+.setup-form input[type="text"],
+.setup-form input[type="number"],
+.setup-form input[type="file"],
+.setup-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  background: #fafafa;
+  border: 1.4px solid #d0d5dd;
+  border-radius: 10px;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+.setup-form textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.setup-form input:focus,
+.setup-form textarea:focus {
+  background: #fff;
+  border-color: #2563eb;
+  box-shadow: 0px 0px 0px 3px rgba(37, 99, 235, 0.12);
+}
+
+/* ============================================
+   SUBMIT BUTTON
+============================================ */
+.setup-form button {
+  width: 100%;
+  padding: 14px;
+  background: #2563eb;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background 0.25s ease, opacity 0.2s, transform 0.12s;
+}
+
+.setup-form button:hover {
+  background: #1e50c8;
+}
+
+.setup-form button:active {
+  transform: scale(0.97);
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+============================================ */
+@media (max-width: 500px) {
+  .setup-container h2 {
+    font-size: 26px;
+  }
+
+  .setup-form {
+    padding: 25px 20px;
+  }
+}

@@ -1,0 +1,8 @@
+.calendar-page { padding:20px; }
+.date-block { margin-bottom:18px; }
+.date-list { background:#fff;padding:12px;border-radius:8px; }
+.cal-row { display:flex;justify-content:space-between;padding:12px;border-bottom:1px solid #f1f1f1; }
+.cal-row:last-child { border-bottom: none; }
+.status.pending { background:#fff3cd;padding:4px 8px;border-radius:6px; }
+.status.accepted { background:#d1fae5;padding:4px 8px;border-radius:6px; }
+.status.completed { background:#dbeafe;padding:4px 8px;border-radius:6px; }

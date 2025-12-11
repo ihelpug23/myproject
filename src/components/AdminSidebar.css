@@ -1,0 +1,100 @@
+/* SIDEBAR WRAPPER */
+.admin-sidebar {
+  width: 250px;
+  background: #0f172a;
+  color: white;
+  min-height: 100vh;
+  padding: 25px 15px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  overflow-y: auto;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.15);
+  z-index: 10;
+}
+
+/* TITLE */
+.admin-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #f1f5f9;
+}
+
+/* MENU LIST */
+.admin-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* MENU ITEMS */
+.admin-menu li {
+  margin-bottom: 8px;
+}
+
+/* LINKS */
+.admin-menu a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #e2e8f0;
+  font-size: 15px;
+  transition: 0.25s ease;
+}
+
+/* HOVER EFFECT */
+.admin-menu a:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+}
+
+/* ACTIVE LINK */
+.admin-menu a.active {
+  background: #1e293b;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* LOGOUT BUTTON */
+.admin-logout-btn {
+  width: 100%;
+  padding: 12px 15px;
+  margin-top: 20px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.admin-logout-btn:hover {
+  background: #dc2626;
+}
+
+/* RESPONSIVE FIX */
+@media (max-width: 900px) {
+  .admin-sidebar {
+    width: 220px;
+  }
+}
+
+@media (max-width: 700px) {
+  .admin-sidebar {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 200px;
+    z-index: 1000;
+  }
+}

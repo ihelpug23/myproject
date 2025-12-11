@@ -1,0 +1,128 @@
+/* ===============================
+   FOOTER MAIN
+================================ */
+.ihelp-footer {
+  background: #d9e3ff;
+  padding: 60px 40px 30px;
+  font-family: "Inter", sans-serif;
+  color: #111;
+}
+
+/* Layout row */
+.footer-section {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ===============================
+   BRAND
+================================ */
+.footer-brand {
+  text-align: left;
+}
+
+.footer-logo {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.footer-brand h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.footer-brand p {
+  color: #4b5563;
+  margin-bottom: 20px;
+}
+
+/* ===============================
+   SOCIAL ICONS
+================================ */
+.footer-social {
+  display: flex;
+  gap: 12px;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  background: white;
+  color: #1e293b;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.icon:hover {
+  background: #3b82f6;
+  color: white;
+}
+
+/* ===============================
+   FOOTER COLUMNS
+================================ */
+.footer-col h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.footer-col a {
+  display: block;
+  color: #1e293b;
+  margin-bottom: 6px;
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  color: #2563eb;
+}
+
+/* ===============================
+   SUBSCRIBE BOX
+================================ */
+.subscribe-box {
+  display: flex;
+  margin-top: 10px;
+}
+
+.subscribe-box input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: white;
+  border-radius: 8px 0 0 8px;
+}
+
+.subscribe-box button {
+  background: #2563eb;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 0 8px 8px 0;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.subscribe-box button:hover {
+  background: #1d4ed8;
+}
+
+/* ===============================
+   BOTTOM COPYRIGHT
+================================ */
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  color: #475569;
+  border-top: 1px solid #cbd5e1;
+}

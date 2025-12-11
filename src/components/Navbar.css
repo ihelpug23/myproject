@@ -1,0 +1,142 @@
+/* MAIN GLASS NAVBAR */
+.nav-glass {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+  backdrop-filter: blur(14px) saturate(180%);
+  background: rgba(255, 255, 255, 0.55);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+/* Layout */
+.nav-container {
+  max-width: 1250px;
+  margin: auto;
+  padding: 14px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.nav-logo img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.logo-text h2 {
+  margin: 0;
+  color: #0b122b;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.logo-text span {
+  font-size: 12px;
+  color: #4a6cff;
+  font-weight: 600;
+}
+
+/* MENU */
+.nav-menu {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  list-style: none;
+}
+
+.nav-menu li a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: #0b122b;
+  font-weight: 600;
+  padding: 8px 12px;
+  transition: all 0.3s ease;
+}
+
+.nav-menu li a:hover {
+  color: #005bff;
+  transform: translateY(-2px);
+}
+
+/* ACTIVE */
+.nav-menu .active a {
+  color: #005bff;
+  border-bottom: 2px solid #005bff;
+}
+
+/* REGISTER BUTTON */
+.btn-register {
+  background: linear-gradient(90deg, #005bff, #4bb8ff);
+  color: white !important;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgba(0, 91, 255, 0.25);
+}
+
+.btn-register:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 91, 255, 0.35);
+}
+
+/* MOBILE MENU BUTTON */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #0b122b;
+}
+
+/* MOBILE MENU SLIDE */
+.mobile-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  background: rgba(255,255,255,0.8);
+  padding: 25px;
+  backdrop-filter: blur(12px);
+  animation: slideDown 0.3s ease;
+}
+
+.btn-register-mobile {
+  background: linear-gradient(90deg, #005bff, #4bb8ff);
+  color: white;
+  padding: 12px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 900px) {
+  .nav-menu {
+    display: none;
+  }
+  .nav-toggle {
+    display: block;
+  }
+}
+
+/* ANIMATION */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

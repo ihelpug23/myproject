@@ -1,0 +1,135 @@
+.admin-settings-page {
+  padding: 30px;
+}
+
+.admin-settings-page h1 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.settings-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 650px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+/* Inputs */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Logo preview */
+.logo-preview {
+  width: 140px;
+  border-radius: 8px;
+  margin-top: 10px;
+  border: 1px solid #ddd;
+}
+
+/* MULTI SELECT ROLES */
+.multi-select-group label {
+  font-weight: 500;
+}
+
+.roles-box {
+  display: flex;
+  gap: 15px;
+  margin-top: 8px;
+}
+
+.checkbox-item input {
+  margin-right: 6px;
+}
+
+/* Toggle Switch */
+.toggle-group {
+  margin-bottom: 15px;
+}
+
+.toggle-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.toggle-label input {
+  display: none;
+}
+
+.toggle-switch {
+  width: 45px;
+  height: 24px;
+  background: #bbb;
+  border-radius: 20px;
+  position: relative;
+}
+
+.toggle-switch::after {
+  content: "";
+  width: 20px;
+  height: 20px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  left: 2px;
+  top: 2px;
+  transition: 0.25s;
+}
+
+.toggle-label input:checked + .toggle-switch {
+  background: #007bff;
+}
+
+.toggle-label input:checked + .toggle-switch::after {
+  transform: translateX(21px);
+}
+
+/* BUTTONS */
+.button-row {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.save-btn,
+.test-btn,
+.reset-btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.save-btn {
+  background: #28a745;
+}
+
+.test-btn {
+  background: #007bff;
+}
+
+.reset-btn {
+  background: #dc3545;
+}
